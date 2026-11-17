@@ -1,0 +1,69 @@
+# Run from the original workspace after run_selection.R.
+exprs<-parse('output/JTD_model_selection_20261110/code/run_selection.R')
+for(e in exprs){
+ if(is.call(e)&&identical(e[[1]],as.name('<-'))&&identical(e[[2]],as.name('batches')))break
+ eval(e)
+}
+sel<-fread(file.path(ROOT,'selected_models.csv'))
+project_one<-function(t){
+ tr<-t[year<=2023];current_outcome<-tr$outcome[1];h<-27L
+ xx<-make_cov(tr,h);xd<-make_cov(tr,h,.9);z<-link_rate(tr$Rate,current_outcome)
+ get_mu<-function(name){
+  if(name%chin%c('original','innovation_correction','damped_covariates','ensemble_original_drift')){
+   f<-fit_one(z,h,'risk4',xx$train,xx$future)
+   if(name=='innovation_correction')return(f$mu+tail(as.numeric(residuals(f$fit)),1))
+   if(name=='damped_covariates')return(predict_new_cov(f,xd$future)$mu)
+   if(name=='ensemble_original_drift')return((f$mu+fit_one(z,h,'drift')$mu)/2)
+   return(f$mu)
+  }
+  if(name=='recent15_arimax'){
+   tt<-tail(tr,15);cx<-make_cov(tt,h)
+   return(fit_one(link_rate(tt$Rate,current_outcome),h,'risk4',cx$train,cx$future)$mu)
+  }
+  if(name%chin%c('rw_covariates_drift','rw_covariates_no_drift'))return(fixed_rw(z,xx,name=='rw_covariates_drift')$mu)
+  if(startsWith(name,'ridge')||name=='ensemble_ridge10_drift'){
+   nm<-if(name=='ensemble_ridge10_drift')'ridge10_full' else name
+   tt<-if(grepl('recent15',nm))tail(tr,15) else tr
+   mu<-ridge_diff(link_rate(tt$Rate,current_outcome),make_cov(tt,h,.9),as.numeric(sub('ridge([0-9]+)_.*','\\1',nm)))
+   if(name=='ensemble_ridge10_drift')mu<-(mu+fit_one(z,h,'drift')$mu)/2
+   return(mu)
+  }
+  fit_one(z,h,name,xx$train,xx$future)$mu
+ }
+ names<-unique(c(sel[sel$outcome==current_outcome]$model,'original'))
+ rbindlist(lapply(names,function(name){
+  mu<-get_mu(name);rate<-inverse_rate(mu,current_outcome)
+  cbind(t[1,.(location,sex,age,outcome)],data.table(model=name,year=2023+seq_len(h),mu,rate))
+ }))
+}
+dir.create(file.path(ROOT,'future_cache'),showWarnings=FALSE)
+batches<-split(seq_along(tasks),ceiling(seq_along(tasks)/16))
+job2<-function(i){
+ path<-file.path(ROOT,'future_cache',sprintf('%03d.rds',i));if(file.exists(path))return(TRUE)
+ z<-rbindlist(lapply(tasks[batches[[i]]],project_one));saveRDS(z,path);TRUE
+}
+remaining<-which(!file.exists(file.path(ROOT,'future_cache',sprintf('%03d.rds',seq_along(batches)))))
+if(length(remaining)){
+ cl<-makeCluster(6,outfile='selection_future_workers.log')
+ clusterEvalQ(cl,{Sys.setlocale('LC_CTYPE','English_United States.utf8');suppressPackageStartupMessages({library(data.table);library(forecast)});setDTthreads(1)})
+ clusterExport(cl,c('job2','ROOT','batches','tasks','project_one','sel','make_cov','fixed_rw','ridge_diff','rr',
+  'link_rate','inverse_rate','bounded_logit','recent_slope','fit_one','predict_new_cov','model_columns'))
+ tryCatch(invisible(parLapplyLB(cl,remaining,job2,chunk.size=1)),finally=stopCluster(cl))
+}
+p<-rbindlist(lapply(file.path(ROOT,'future_cache',sprintf('%03d.rds',seq_along(batches))),readRDS))
+pop<-d[year==2023,.(location,sex,age,outcome,pop2023=population)]
+p<-merge(p,pop,by=c('location','sex','age','outcome'))
+p<-merge(p,x$u[,.(location,sex,age,year,growth)],by=c('location','sex','age','year'))
+stopifnot(!anyNA(p$growth),all(is.finite(p$rate)),all(p$rate>=0))
+p[,number:=rate*pop2023*growth/1e5]
+saveRDS(p,file.path(ROOT,'selected_future_predictions.rds'))
+rg<-p[,.(number=sum(number),invalid_mortality=sum(outcome=='Deaths'&rate>1e5)),by=.(outcome,model,year)]
+ref<-rg[model=='original',.(outcome,year,reference=number)]
+rg<-merge(rg,ref,by=c('outcome','year'));rg[,percent_difference:=100*(number/reference-1)]
+actual<-d[year==2023,.(actual2023=sum(Number)),by=outcome]
+rg<-merge(rg,actual,by='outcome');rg[,percent_change_2023:=100*(number/actual2023-1)]
+fwrite(rg,file.path(ROOT,'regional_future_comparison.csv'))
+fwrite(rg[year==2050],file.path(ROOT,'regional_2050_comparison.csv'))
+loc<-p[year==2050,.(number=sum(number)),by=.(location,outcome,model)]
+fwrite(loc,file.path(ROOT,'location_2050_comparison.csv'))
+cat('PROJECTED',nrow(p),'future strata-model-years\n');print(rg[year==2050])

@@ -1,0 +1,4 @@
+origin,outcome,model,n,wRMSE,coverage_pct
+2018,Deaths,Restricted Foreman style,5440,19.225533799655,80.580970796753
+2016,Deaths,Restricted Foreman style,7616,30.4585659922561,83.5470571384412
+2010,Deaths,Restricted Foreman style,14144,93.2785493741652,31.5076942699471

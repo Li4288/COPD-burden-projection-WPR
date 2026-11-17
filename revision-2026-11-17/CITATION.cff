@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite this versioned source and derived-results release."
+title: "COPD burden projections in 32 selected Western Pacific locations"
+type: software
+version: "2.0.0-revision-20261117"
+date-released: 2026-11-17
+license: MIT
+repository-code: "https://github.com/Li4288/COPD-burden-projection-WPR"
+url: "https://github.com/Li4288/COPD-burden-projection-WPR/releases/tag/v2.0.0-revision-20261117"
+authors:
+  - family-names: "Li"
+    given-names: "Chaofan"
+  - family-names: "Lin"
+    given-names: "Yongqi"
+  - family-names: "Zhang"
+    given-names: "Baoliang"
+  - family-names: "Wu"
+    given-names: "Jun"
+  - family-names: "Zhou"
+    given-names: "Qunhao"
+  - family-names: "Wang"
+    given-names: "Shenyan"
+  - family-names: "Cheng"
+    given-names: "Mingmei"
+  - family-names: "Liu"
+    given-names: "Xiaofeng"
+  - family-names: "Wang"
+    given-names: "Yanzhong"
+  - family-names: "Kan"
+    given-names: "Hongxing"
+  - family-names: "Xie"
+    given-names: "Wanqing"

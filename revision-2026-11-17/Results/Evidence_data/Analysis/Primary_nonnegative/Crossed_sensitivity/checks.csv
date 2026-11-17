@@ -1,0 +1,10 @@
+check,value,passed
+lower_path_link_superposition,1.77635683940025e-15,TRUE
+higher_path_link_superposition,1.77635683940025e-15,TRUE
+all_scenario_strata,235008,TRUE
+all_SSP_reference_rows,60,TRUE
+SSP_reference_reproduction,3.9467441133755e-15,TRUE
+SDI_reference_rows,24,TRUE
+SDI_sensitivity_reproduction,8.08918908026919e-15,TRUE
+main_reference_reproduction,4.4703483581543e-07,TRUE
+no_invalid_centers,0,TRUE

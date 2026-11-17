@@ -1,0 +1,42 @@
+﻿Study / source label,Decision,Reason,Pooled 80+ growth (sex),Official hierarchy label,GBD location_id,Location set version used,Parent ID in that set,Level in that set,Other occurrence set versions
+American Samoa,Included,Direct WHO-list match with local 204-directory data,Male,American Samoa,298,1511,21,3,"1264,1300,1305"
+Australia,Included,Direct WHO-list match with local 204-directory data,,Australia,71,1511,70,3,"1266,1437,1307,1300,1305"
+Brunei Darussalam,Included,Direct WHO-list match with local 204-directory data,,Brunei Darussalam,66,1511,65,3,"1266,1434,1300,1305"
+Cambodia,Included,Direct WHO-list match with local 204-directory data,,Cambodia,10,1511,9,3,"1300,1305"
+China,Included,"Selected national series labelled China. Published GBD 2023 China geography covers 31 mainland provincial-level units and Hong Kong/Macao SARs; see Zhang et al. 2026, DOI 10.1097/CM9.0000000000003898. UN156 growth is an explicit proxy, with combined-growth sensitivity in Table S19.",,China,6,1511,5,3,"1437,1300,1305"
+Cook Islands,Included,Direct WHO-list match with local 204-directory data,,Cook Islands,320,1511,21,3,1264
+Fiji,Included,Direct WHO-list match with local 204-directory data,,Fiji,22,1511,21,3,"1266,1264,1300,1305"
+Guam,Included,Direct WHO-list match with local 204-directory data,,Guam,351,1511,21,3,"1264,1300,1305"
+Indonesia,Included,Direct WHO-list match with local 204-directory data,,Indonesia,11,1511,9,3,"1437,1434,1300,1305"
+Japan,Included,Direct WHO-list match with local 204-directory data,,Japan,67,1511,65,3,"1437,1307,1300,1305"
+Kiribati,Included,Direct WHO-list match with local 204-directory data,Male,Kiribati,23,1511,21,3,"1266,1264,1300,1305"
+Lao People's Democratic Republic,Included,Direct WHO-list match with local 204-directory data,,Lao People's Democratic Republic,12,1511,9,3,"1300,1305"
+Malaysia,Included,Direct WHO-list match with local 204-directory data,,Malaysia,13,1511,9,3,"1266,1434,1300,1305"
+Marshall Islands,Included,Direct WHO-list match with local 204-directory data,Male / Female,Marshall Islands,24,1511,21,3,"1264,1300,1305"
+Micronesia (Federated States of),Included,Direct WHO-list match with local 204-directory data,,Micronesia (Federated States of),25,1511,21,3,"1264,1300,1305"
+Mongolia,Included,Direct WHO-list match with local 204-directory data,,Mongolia,38,1511,32,3,"1300,1305"
+Nauru,Included,Direct WHO-list match with local 204-directory data,Male / Female,Nauru,369,1511,21,3,"1266,1264,1300,1305"
+New Zealand,Included,Direct WHO-list match with local 204-directory data,,New Zealand,72,1511,70,3,"1266,1307,1300,1305"
+Niue,Included,Direct WHO-list match with local 204-directory data,Male / Female,Niue,374,1511,21,3,1264
+Northern Mariana Islands,Included,Direct WHO-list match with local 204-directory data,,Northern Mariana Islands,376,1511,21,3,"1264,1300,1305"
+Palau,Included,Direct WHO-list match with local 204-directory data,Male,Palau,380,1511,21,3,"1264,1300,1305"
+Papua New Guinea,Included,Direct WHO-list match with local 204-directory data,,Papua New Guinea,26,1511,21,3,"1266,1264,1300,1305"
+Philippines,Included,Direct WHO-list match with local 204-directory data,,Philippines,16,1511,9,3,"1300,1305"
+Republic of Korea,Included,Direct WHO-list match with local 204-directory data,,Republic of Korea,68,1511,65,3,"1437,1307,1300,1305"
+Samoa,Included,Direct WHO-list match with local 204-directory data,,Samoa,27,1511,21,3,"1266,1264,1300,1305"
+Singapore,Included,Direct WHO-list match with local 204-directory data,,Singapore,69,1511,65,3,"1266,1300,1305"
+Solomon Islands,Included,Direct WHO-list match with local 204-directory data,,Solomon Islands,28,1511,21,3,"1266,1264,1300,1305"
+Tokelau,Included,Direct WHO-list match with local 204-directory data,Male / Female,Tokelau,413,1511,21,3,1264
+Tonga,Included,Direct WHO-list match with local 204-directory data,,Tonga,29,1511,21,3,"1266,1264,1300,1305"
+Tuvalu,Included,Direct WHO-list match with local 204-directory data,Male / Female,Tuvalu,416,1511,21,3,"1266,1264,1300,1305"
+Vanuatu,Included,Direct WHO-list match with local 204-directory data,,Vanuatu,30,1511,21,3,"1266,1264,1300,1305"
+Viet Nam,Included,Direct WHO-list match with local 204-directory data,,Viet Nam,20,1511,9,3,"1300,1305"
+Democratic People's Republic of Korea,Not separately included,Outside selected WHO WPR scope; previously mislabeled as Fiji or Niue,,Democratic People's Republic of Korea,7,1511,5,3,"1300,1305"
+Myanmar,Not separately included,Outside selected WHO WPR scope; previously mislabeled as Fiji or Niue,,Myanmar,15,1511,9,3,"1300,1305"
+Hong Kong SAR (China),Not separately included,Not added as a separate burden series. Follow published GBD 2023 China coverage including Hong Kong/Macao SARs; hierarchy classifications alone do not establish aggregation. UN population series included in the combined-growth sensitivity.,,Hong Kong Special Administrative Region of China,354,1300,239,2,1305
+Macao SAR (China),Not separately included,Not added as a separate burden series. Follow published GBD 2023 China coverage including Hong Kong/Macao SARs; hierarchy classifications alone do not establish aggregation. UN population series included in the combined-growth sensitivity.,,Macao Special Administrative Region of China,361,1300,239,2,1305
+French Polynesia,Not separately included,No separate harmonized local inputs; not evidence of universal GBD unavailability,,,,,,,
+New Caledonia,Not separately included,No separate harmonized local inputs; not evidence of universal GBD unavailability,,,,,,,
+Pitcairn Islands,Not separately included,No separate harmonized local inputs; not evidence of universal GBD unavailability,,,,,,,
+Wallis and Futuna,Not separately included,No separate harmonized local inputs; not evidence of universal GBD unavailability,,,,,,,
+Taiwan (Province of China),Not separately included,Separate GBD location ID 8; not part of the fixed 32-location selection and not added to the China series.,,Taiwan,8,1511,5,3,"1300,1305"

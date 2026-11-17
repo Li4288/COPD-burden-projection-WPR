@@ -1,7 +1,5 @@
-# COPD burden projection in the Western Pacific Region
+# COPD burden projections in the Western Pacific
 
-This repository contains the code used to project COPD mortality, DALYs, prevalence, and incidence in the Western Pacific Region from 2024 to 2050.
+The current revision is [v2.0.0-revision-20261117](https://github.com/Li4288/COPD-burden-projection-WPR/releases/tag/v2.0.0-revision-20261117).
 
-The analysis was conducted using ARIMA and ARIMAX models based on Global Burden of Disease (GBD) 2023 data.
-
-All scripts are provided to reproduce the main results of the study.
+See [current source and reproduction guide](revision-2026-11-17/README.md). Source and derived results are archived together in the release asset. Earlier root-level files are historical and are not the current primary analysis. Raw third-party inputs are obtained from their source institutions subject to their terms.

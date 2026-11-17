@@ -1,0 +1,20 @@
+Sys.setlocale('LC_CTYPE','English_United States.utf8')
+suppressPackageStartupMessages(library(data.table));setDTthreads(1)
+A<-'Innovation';W<-'Working'
+source(file.path(W,'ARIMAX32_code/code/model_functions.R'))
+p<-readRDS(file.path(A,'all_predictions.rds'));dg<-fread(file.path(A,'diagnostics.csv'))
+keys<-c('location','sex','age','outcome','origin','scenario','year')
+z<-merge(p[model=='original'],p[model=='innovation_correction'],by=keys,suffixes=c('_old','_new'))
+z<-merge(z,dg[,.(location,sex,age,outcome,origin,last_innovation)],by=c('location','sex','age','outcome','origin'))
+stopifnot(nrow(p)==1801728,nrow(z)*2==nrow(p),max(abs(z$mu_new-z$mu_old-z$last_innovation))<1e-12,all(z$se_new==z$se_old))
+inv<-p[,.(difference=max(abs(rate-inverse_rate(mu,.BY$outcome)))),by=outcome];stopifnot(all(inv$difference<1e-10))
+pr<-readRDS(file.path(W,'pred.rds'))[model=='risk4']
+cc<-merge(pr,p[model=='innovation_correction'&origin%in%c(2018,2023)&scenario%chin%c('reference','lower_exposure','higher_exposure')],by=keys,suffixes=c('_main','_followup'))
+stopifnot(nrow(cc)==4352*(5+27*3),all(cc$mu_main==cc$mu_followup),all(cc$se_main==cc$se_followup))
+fu<-readRDS(file.path(A,'future_predictions.rds'))
+rt<-fu[,.(number=sum(number)),by=.(model,scenario,outcome,year)]
+saved<-fread(file.path(A,'regional_trajectories.csv'));ck<-merge(rt,saved,by=c('model','scenario','outcome','year'),suffixes=c('_audit','_saved'))
+stopifnot(nrow(ck)==nrow(rt),max(abs(ck$number_audit-ck$number_saved))<1e-5)
+gate<-fread(file.path(A,'replacement_decision.csv'));stopifnot(all(gate$passed))
+check<-data.table(check=c('all candidate rows retained','innovation added exactly once','native conditional SE retained','inverse link exact','main production predictions equal tested candidate','regional aggregation reproduced','fixed replacement conditions passed'),passed=TRUE)
+fwrite(check,file.path(A,'final_analysis_checks.csv'));cat('PASSED',nrow(check),'full-matrix checks\n')

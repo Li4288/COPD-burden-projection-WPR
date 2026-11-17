@@ -1,0 +1,6 @@
+suppressPackageStartupMessages(library(data.table))
+files<-list.files('output/JTD_model_selection_20261110/cache',full.names=TRUE,pattern='rds$')
+a<-rbindlist(lapply(files,function(f)readRDS(f)$pred))
+b<-readRDS('output/PAF_32locations_revision_20261110/forecast/forecasts_and_holdouts.rds')
+c<-merge(a[origin==2018&model=='original'],b[origin==2018&model=='risk4'],by=c('location','sex','age','outcome','year'))
+print(c[,.(n=.N,max_mu=max(abs(mu.x-mu.y)),max_rate=max(abs(rate.x-rate.y))),by=outcome])

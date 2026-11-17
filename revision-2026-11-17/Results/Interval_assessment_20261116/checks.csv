@@ -1,0 +1,9 @@
+check,passed
+Calibration target years end by 2018,TRUE
+Test targets start in 2019,TRUE
+All test strata retained,TRUE
+Original point forecasts unchanged,TRUE
+Original intervals retained,TRUE
+Support-respecting death and prevalence simulations,TRUE
+No main model refit,TRUE
+No calibrated 2050 claim,TRUE

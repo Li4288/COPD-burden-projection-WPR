@@ -1,0 +1,513 @@
+location,outcome,origin,fits,fallback,LB_evaluated,LB_pass,min_lag,max_lag
+American Samoa,DALYs,2010,34,0,34,22,4,4
+American Samoa,DALYs,2016,34,0,34,33,5,5
+American Samoa,DALYs,2018,34,0,34,34,5,5
+American Samoa,DALYs,2023,34,0,34,34,6,6
+American Samoa,Deaths,2010,34,0,34,23,4,4
+American Samoa,Deaths,2016,34,0,34,33,5,5
+American Samoa,Deaths,2018,34,0,34,34,5,5
+American Samoa,Deaths,2023,34,0,34,34,6,6
+American Samoa,Incidence,2010,34,0,34,4,4,5
+American Samoa,Incidence,2016,34,0,34,14,5,5
+American Samoa,Incidence,2018,34,0,34,14,5,5
+American Samoa,Incidence,2023,34,0,34,27,6,6
+American Samoa,Prevalence,2010,34,1,34,7,4,5
+American Samoa,Prevalence,2016,34,0,34,16,5,5
+American Samoa,Prevalence,2018,34,0,34,14,5,5
+American Samoa,Prevalence,2023,34,0,34,27,6,6
+Australia,DALYs,2010,34,0,34,32,4,4
+Australia,DALYs,2016,34,0,34,33,5,5
+Australia,DALYs,2018,34,0,34,32,5,5
+Australia,DALYs,2023,34,0,34,31,6,6
+Australia,Deaths,2010,34,0,34,33,4,4
+Australia,Deaths,2016,34,0,34,33,5,5
+Australia,Deaths,2018,34,0,34,32,5,5
+Australia,Deaths,2023,34,0,34,32,6,6
+Australia,Incidence,2010,34,0,34,3,4,5
+Australia,Incidence,2016,34,0,34,5,5,5
+Australia,Incidence,2018,34,1,34,10,5,5
+Australia,Incidence,2023,34,0,34,26,6,6
+Australia,Prevalence,2010,34,0,34,1,4,5
+Australia,Prevalence,2016,34,1,34,5,5,5
+Australia,Prevalence,2018,34,0,34,5,5,5
+Australia,Prevalence,2023,34,2,34,30,6,6
+Brunei Darussalam,DALYs,2010,34,0,34,21,4,4
+Brunei Darussalam,DALYs,2016,34,0,34,26,5,5
+Brunei Darussalam,DALYs,2018,34,0,34,30,5,5
+Brunei Darussalam,DALYs,2023,34,0,34,33,6,6
+Brunei Darussalam,Deaths,2010,34,2,34,17,4,4
+Brunei Darussalam,Deaths,2016,34,0,34,25,5,5
+Brunei Darussalam,Deaths,2018,34,0,34,28,5,5
+Brunei Darussalam,Deaths,2023,34,0,34,33,6,6
+Brunei Darussalam,Incidence,2010,34,2,34,1,4,5
+Brunei Darussalam,Incidence,2016,34,1,34,6,5,5
+Brunei Darussalam,Incidence,2018,34,2,34,3,5,5
+Brunei Darussalam,Incidence,2023,34,2,34,25,6,6
+Brunei Darussalam,Prevalence,2010,34,3,34,1,4,5
+Brunei Darussalam,Prevalence,2016,34,1,34,4,5,5
+Brunei Darussalam,Prevalence,2018,34,1,34,5,5,5
+Brunei Darussalam,Prevalence,2023,34,1,34,31,6,6
+Cambodia,DALYs,2010,34,0,34,30,4,4
+Cambodia,DALYs,2016,34,0,34,27,5,5
+Cambodia,DALYs,2018,34,0,34,25,5,5
+Cambodia,DALYs,2023,34,0,34,33,6,6
+Cambodia,Deaths,2010,34,0,34,29,4,4
+Cambodia,Deaths,2016,34,0,34,27,5,5
+Cambodia,Deaths,2018,34,0,34,25,5,5
+Cambodia,Deaths,2023,34,0,34,31,6,6
+Cambodia,Incidence,2010,34,1,34,7,4,5
+Cambodia,Incidence,2016,34,0,34,6,5,5
+Cambodia,Incidence,2018,34,1,34,10,5,5
+Cambodia,Incidence,2023,34,1,34,26,6,6
+Cambodia,Prevalence,2010,34,0,34,13,4,5
+Cambodia,Prevalence,2016,34,0,34,12,5,5
+Cambodia,Prevalence,2018,34,1,34,9,5,5
+Cambodia,Prevalence,2023,34,1,34,25,6,6
+China,DALYs,2010,34,1,34,19,4,5
+China,DALYs,2016,34,3,34,24,5,5
+China,DALYs,2018,34,1,34,21,5,5
+China,DALYs,2023,34,0,34,33,6,6
+China,Deaths,2010,34,0,34,17,4,4
+China,Deaths,2016,34,3,34,21,5,5
+China,Deaths,2018,34,1,34,22,5,5
+China,Deaths,2023,34,0,34,33,6,6
+China,Incidence,2010,34,3,34,4,4,5
+China,Incidence,2016,34,2,34,9,5,5
+China,Incidence,2018,34,3,34,10,5,5
+China,Incidence,2023,34,0,34,13,6,6
+China,Prevalence,2010,34,5,34,6,4,5
+China,Prevalence,2016,34,0,34,9,5,5
+China,Prevalence,2018,34,1,34,9,5,5
+China,Prevalence,2023,34,0,34,17,6,6
+Cook Islands,DALYs,2010,34,0,34,33,4,4
+Cook Islands,DALYs,2016,34,0,34,33,5,5
+Cook Islands,DALYs,2018,34,0,34,33,5,5
+Cook Islands,DALYs,2023,34,0,34,34,6,6
+Cook Islands,Deaths,2010,34,0,34,31,4,4
+Cook Islands,Deaths,2016,34,0,34,32,5,5
+Cook Islands,Deaths,2018,34,0,34,32,5,5
+Cook Islands,Deaths,2023,34,0,34,33,6,6
+Cook Islands,Incidence,2010,34,0,34,17,4,5
+Cook Islands,Incidence,2016,34,0,34,21,5,5
+Cook Islands,Incidence,2018,34,0,34,29,5,5
+Cook Islands,Incidence,2023,34,0,34,31,6,6
+Cook Islands,Prevalence,2010,34,1,34,19,4,5
+Cook Islands,Prevalence,2016,34,1,34,15,5,5
+Cook Islands,Prevalence,2018,34,0,34,24,5,5
+Cook Islands,Prevalence,2023,34,0,34,26,6,6
+Fiji,DALYs,2010,34,0,34,24,4,4
+Fiji,DALYs,2016,34,1,34,26,5,5
+Fiji,DALYs,2018,34,1,34,30,5,5
+Fiji,DALYs,2023,34,0,34,33,6,6
+Fiji,Deaths,2010,34,2,34,26,4,4
+Fiji,Deaths,2016,34,0,34,25,5,5
+Fiji,Deaths,2018,34,0,34,29,5,5
+Fiji,Deaths,2023,34,0,34,34,6,6
+Fiji,Incidence,2010,34,2,34,14,4,4
+Fiji,Incidence,2016,34,0,34,13,5,5
+Fiji,Incidence,2018,34,1,34,12,5,5
+Fiji,Incidence,2023,34,0,34,18,6,6
+Fiji,Prevalence,2010,34,2,34,22,4,5
+Fiji,Prevalence,2016,34,0,34,11,5,5
+Fiji,Prevalence,2018,34,0,34,11,5,5
+Fiji,Prevalence,2023,34,1,34,14,6,6
+Guam,DALYs,2010,34,0,34,29,4,4
+Guam,DALYs,2016,34,0,34,32,5,5
+Guam,DALYs,2018,34,0,34,32,5,5
+Guam,DALYs,2023,34,0,34,34,6,6
+Guam,Deaths,2010,34,1,34,29,4,4
+Guam,Deaths,2016,34,0,34,32,5,5
+Guam,Deaths,2018,34,0,34,32,5,5
+Guam,Deaths,2023,34,0,34,33,6,6
+Guam,Incidence,2010,34,1,34,9,4,5
+Guam,Incidence,2016,34,0,34,4,5,5
+Guam,Incidence,2018,34,0,34,5,5,5
+Guam,Incidence,2023,34,0,34,26,6,6
+Guam,Prevalence,2010,34,0,34,8,4,5
+Guam,Prevalence,2016,34,0,34,1,5,5
+Guam,Prevalence,2018,34,0,34,2,5,5
+Guam,Prevalence,2023,34,0,34,27,6,6
+Indonesia,DALYs,2010,34,1,34,27,4,4
+Indonesia,DALYs,2016,34,0,34,26,5,5
+Indonesia,DALYs,2018,34,0,34,26,5,5
+Indonesia,DALYs,2023,34,0,34,33,6,6
+Indonesia,Deaths,2010,34,0,34,27,4,5
+Indonesia,Deaths,2016,34,0,34,26,5,5
+Indonesia,Deaths,2018,34,0,34,26,5,5
+Indonesia,Deaths,2023,34,0,34,33,6,6
+Indonesia,Incidence,2010,34,3,34,2,4,5
+Indonesia,Incidence,2016,34,0,34,2,5,5
+Indonesia,Incidence,2018,34,0,34,3,5,5
+Indonesia,Incidence,2023,34,1,34,28,6,6
+Indonesia,Prevalence,2010,34,4,34,7,4,5
+Indonesia,Prevalence,2016,34,0,34,2,5,5
+Indonesia,Prevalence,2018,34,1,34,3,5,5
+Indonesia,Prevalence,2023,34,0,34,28,6,6
+Japan,DALYs,2010,34,0,34,28,4,4
+Japan,DALYs,2016,34,0,34,32,5,5
+Japan,DALYs,2018,34,1,34,31,5,5
+Japan,DALYs,2023,34,1,34,34,6,6
+Japan,Deaths,2010,34,0,34,29,4,4
+Japan,Deaths,2016,34,0,34,32,5,5
+Japan,Deaths,2018,34,0,34,33,5,5
+Japan,Deaths,2023,34,0,34,32,6,6
+Japan,Incidence,2010,34,0,34,18,4,5
+Japan,Incidence,2016,34,4,34,13,5,5
+Japan,Incidence,2018,34,0,34,16,5,5
+Japan,Incidence,2023,34,2,34,19,6,6
+Japan,Prevalence,2010,34,2,34,12,4,5
+Japan,Prevalence,2016,34,2,34,20,5,5
+Japan,Prevalence,2018,34,2,34,13,5,5
+Japan,Prevalence,2023,34,0,34,15,6,6
+Kiribati,DALYs,2010,34,0,34,22,4,5
+Kiribati,DALYs,2016,34,0,34,27,5,5
+Kiribati,DALYs,2018,34,0,34,27,5,5
+Kiribati,DALYs,2023,34,0,34,34,6,6
+Kiribati,Deaths,2010,34,0,34,24,4,5
+Kiribati,Deaths,2016,34,0,34,26,5,5
+Kiribati,Deaths,2018,34,2,34,29,5,5
+Kiribati,Deaths,2023,34,0,34,34,6,6
+Kiribati,Incidence,2010,34,0,34,15,4,5
+Kiribati,Incidence,2016,34,2,34,10,5,5
+Kiribati,Incidence,2018,34,0,34,18,5,5
+Kiribati,Incidence,2023,34,0,34,30,6,6
+Kiribati,Prevalence,2010,34,0,34,15,4,5
+Kiribati,Prevalence,2016,34,0,34,4,5,5
+Kiribati,Prevalence,2018,34,1,34,16,5,5
+Kiribati,Prevalence,2023,34,2,34,28,6,6
+Lao People's Democratic Republic,DALYs,2010,34,4,34,23,4,5
+Lao People's Democratic Republic,DALYs,2016,34,1,34,26,5,5
+Lao People's Democratic Republic,DALYs,2018,34,0,34,24,5,5
+Lao People's Democratic Republic,DALYs,2023,34,0,34,24,6,6
+Lao People's Democratic Republic,Deaths,2010,34,1,34,32,4,4
+Lao People's Democratic Republic,Deaths,2016,34,1,34,30,5,5
+Lao People's Democratic Republic,Deaths,2018,34,1,34,26,5,5
+Lao People's Democratic Republic,Deaths,2023,34,0,34,23,6,6
+Lao People's Democratic Republic,Incidence,2010,34,1,34,5,4,4
+Lao People's Democratic Republic,Incidence,2016,34,0,34,8,5,5
+Lao People's Democratic Republic,Incidence,2018,34,3,34,5,5,5
+Lao People's Democratic Republic,Incidence,2023,34,0,34,24,6,6
+Lao People's Democratic Republic,Prevalence,2010,34,0,34,9,4,5
+Lao People's Democratic Republic,Prevalence,2016,34,1,34,6,5,5
+Lao People's Democratic Republic,Prevalence,2018,34,1,34,7,5,5
+Lao People's Democratic Republic,Prevalence,2023,34,1,34,22,6,6
+Malaysia,DALYs,2010,34,0,34,31,4,4
+Malaysia,DALYs,2016,34,0,34,30,5,5
+Malaysia,DALYs,2018,34,0,34,31,5,5
+Malaysia,DALYs,2023,34,0,34,34,6,6
+Malaysia,Deaths,2010,34,0,34,30,4,4
+Malaysia,Deaths,2016,34,0,34,32,5,5
+Malaysia,Deaths,2018,34,0,34,29,5,5
+Malaysia,Deaths,2023,34,0,34,34,6,6
+Malaysia,Incidence,2010,34,0,34,11,4,5
+Malaysia,Incidence,2016,34,0,34,5,5,5
+Malaysia,Incidence,2018,34,0,34,8,5,5
+Malaysia,Incidence,2023,34,1,34,24,6,6
+Malaysia,Prevalence,2010,34,0,34,15,4,5
+Malaysia,Prevalence,2016,34,1,34,7,5,5
+Malaysia,Prevalence,2018,34,0,34,11,5,5
+Malaysia,Prevalence,2023,34,1,34,19,6,6
+Marshall Islands,DALYs,2010,34,0,34,26,4,4
+Marshall Islands,DALYs,2016,34,0,34,28,5,5
+Marshall Islands,DALYs,2018,34,1,34,27,5,5
+Marshall Islands,DALYs,2023,34,0,34,31,6,6
+Marshall Islands,Deaths,2010,34,0,34,26,4,5
+Marshall Islands,Deaths,2016,34,0,34,27,5,5
+Marshall Islands,Deaths,2018,34,0,34,29,5,5
+Marshall Islands,Deaths,2023,34,0,34,33,6,6
+Marshall Islands,Incidence,2010,34,6,34,6,4,5
+Marshall Islands,Incidence,2016,34,0,34,9,5,5
+Marshall Islands,Incidence,2018,34,1,34,14,5,5
+Marshall Islands,Incidence,2023,34,0,34,27,6,6
+Marshall Islands,Prevalence,2010,34,3,34,4,4,5
+Marshall Islands,Prevalence,2016,34,1,34,8,5,5
+Marshall Islands,Prevalence,2018,34,2,34,12,5,5
+Marshall Islands,Prevalence,2023,34,3,34,24,6,6
+Micronesia (Federated States of),DALYs,2010,34,0,34,32,4,4
+Micronesia (Federated States of),DALYs,2016,34,0,34,30,5,5
+Micronesia (Federated States of),DALYs,2018,34,0,34,33,5,5
+Micronesia (Federated States of),DALYs,2023,34,0,34,33,6,6
+Micronesia (Federated States of),Deaths,2010,34,0,34,33,4,4
+Micronesia (Federated States of),Deaths,2016,34,0,34,31,5,5
+Micronesia (Federated States of),Deaths,2018,34,0,34,33,5,5
+Micronesia (Federated States of),Deaths,2023,34,0,34,33,6,6
+Micronesia (Federated States of),Incidence,2010,34,4,34,3,4,5
+Micronesia (Federated States of),Incidence,2016,34,0,34,6,5,5
+Micronesia (Federated States of),Incidence,2018,34,2,34,6,5,5
+Micronesia (Federated States of),Incidence,2023,34,1,34,20,6,6
+Micronesia (Federated States of),Prevalence,2010,34,0,34,6,4,5
+Micronesia (Federated States of),Prevalence,2016,34,1,34,9,5,5
+Micronesia (Federated States of),Prevalence,2018,34,1,34,12,5,5
+Micronesia (Federated States of),Prevalence,2023,34,0,34,19,6,6
+Mongolia,DALYs,2010,34,0,34,29,4,4
+Mongolia,DALYs,2016,34,1,34,31,5,5
+Mongolia,DALYs,2018,34,0,34,32,5,5
+Mongolia,DALYs,2023,34,0,34,31,6,6
+Mongolia,Deaths,2010,34,0,34,30,4,4
+Mongolia,Deaths,2016,34,0,34,31,5,5
+Mongolia,Deaths,2018,34,0,34,30,5,5
+Mongolia,Deaths,2023,34,0,34,33,6,6
+Mongolia,Incidence,2010,34,2,34,7,4,5
+Mongolia,Incidence,2016,34,0,34,9,5,5
+Mongolia,Incidence,2018,34,2,34,11,5,5
+Mongolia,Incidence,2023,34,1,34,22,6,6
+Mongolia,Prevalence,2010,34,3,34,3,4,5
+Mongolia,Prevalence,2016,34,1,34,12,5,5
+Mongolia,Prevalence,2018,34,0,34,15,5,5
+Mongolia,Prevalence,2023,34,1,34,21,6,6
+Nauru,DALYs,2010,34,0,34,27,4,4
+Nauru,DALYs,2016,34,0,34,27,5,5
+Nauru,DALYs,2018,34,1,34,27,5,5
+Nauru,DALYs,2023,34,0,34,31,6,6
+Nauru,Deaths,2010,34,0,34,27,4,4
+Nauru,Deaths,2016,34,0,34,25,5,5
+Nauru,Deaths,2018,34,0,34,27,5,5
+Nauru,Deaths,2023,34,0,34,30,6,6
+Nauru,Incidence,2010,34,1,34,17,4,5
+Nauru,Incidence,2016,34,0,34,16,5,5
+Nauru,Incidence,2018,34,0,34,16,5,5
+Nauru,Incidence,2023,34,2,34,25,6,6
+Nauru,Prevalence,2010,34,0,34,17,4,5
+Nauru,Prevalence,2016,34,1,34,15,5,5
+Nauru,Prevalence,2018,34,0,34,15,5,5
+Nauru,Prevalence,2023,34,0,34,27,6,6
+New Zealand,DALYs,2010,34,0,34,27,4,4
+New Zealand,DALYs,2016,34,0,34,32,5,5
+New Zealand,DALYs,2018,34,0,34,33,5,5
+New Zealand,DALYs,2023,34,0,34,34,6,6
+New Zealand,Deaths,2010,34,0,34,26,4,4
+New Zealand,Deaths,2016,34,0,34,33,5,5
+New Zealand,Deaths,2018,34,0,34,33,5,5
+New Zealand,Deaths,2023,34,0,34,34,6,6
+New Zealand,Incidence,2010,34,1,34,6,4,5
+New Zealand,Incidence,2016,34,0,34,8,5,5
+New Zealand,Incidence,2018,34,3,34,8,5,5
+New Zealand,Incidence,2023,34,0,34,17,6,6
+New Zealand,Prevalence,2010,34,3,34,9,4,5
+New Zealand,Prevalence,2016,34,0,34,12,5,5
+New Zealand,Prevalence,2018,34,1,34,5,5,5
+New Zealand,Prevalence,2023,34,1,34,15,6,6
+Niue,DALYs,2010,34,1,34,30,4,4
+Niue,DALYs,2016,34,0,34,29,5,5
+Niue,DALYs,2018,34,0,34,29,5,5
+Niue,DALYs,2023,34,0,34,34,6,6
+Niue,Deaths,2010,34,0,34,30,4,5
+Niue,Deaths,2016,34,0,34,34,5,5
+Niue,Deaths,2018,34,1,34,31,5,5
+Niue,Deaths,2023,34,0,34,34,6,6
+Niue,Incidence,2010,34,2,34,25,4,4
+Niue,Incidence,2016,34,4,34,19,5,5
+Niue,Incidence,2018,34,1,34,22,5,5
+Niue,Incidence,2023,34,0,34,27,6,6
+Niue,Prevalence,2010,34,1,34,18,4,4
+Niue,Prevalence,2016,34,3,34,17,5,5
+Niue,Prevalence,2018,34,2,34,19,5,5
+Niue,Prevalence,2023,34,0,34,27,6,6
+Northern Mariana Islands,DALYs,2010,34,0,34,17,4,5
+Northern Mariana Islands,DALYs,2016,34,2,34,21,5,5
+Northern Mariana Islands,DALYs,2018,34,0,34,23,5,5
+Northern Mariana Islands,DALYs,2023,34,0,34,32,6,6
+Northern Mariana Islands,Deaths,2010,34,1,34,16,4,5
+Northern Mariana Islands,Deaths,2016,34,0,34,23,5,5
+Northern Mariana Islands,Deaths,2018,34,1,34,23,5,5
+Northern Mariana Islands,Deaths,2023,34,0,34,32,6,6
+Northern Mariana Islands,Incidence,2010,34,1,34,11,4,5
+Northern Mariana Islands,Incidence,2016,34,1,34,11,5,5
+Northern Mariana Islands,Incidence,2018,34,0,34,16,5,5
+Northern Mariana Islands,Incidence,2023,34,0,34,24,6,6
+Northern Mariana Islands,Prevalence,2010,34,1,34,7,4,5
+Northern Mariana Islands,Prevalence,2016,34,0,34,15,5,5
+Northern Mariana Islands,Prevalence,2018,34,0,34,16,5,5
+Northern Mariana Islands,Prevalence,2023,34,0,34,24,6,6
+Palau,DALYs,2010,34,0,34,28,4,4
+Palau,DALYs,2016,34,0,34,31,5,5
+Palau,DALYs,2018,34,0,34,31,5,5
+Palau,DALYs,2023,34,0,34,34,6,6
+Palau,Deaths,2010,34,0,34,28,4,4
+Palau,Deaths,2016,34,0,34,32,5,5
+Palau,Deaths,2018,34,0,34,32,5,5
+Palau,Deaths,2023,34,1,34,34,6,6
+Palau,Incidence,2010,34,0,34,4,4,5
+Palau,Incidence,2016,34,0,34,1,5,5
+Palau,Incidence,2018,34,0,34,1,5,5
+Palau,Incidence,2023,34,0,34,20,6,6
+Palau,Prevalence,2010,34,1,34,9,4,5
+Palau,Prevalence,2016,34,0,34,2,5,5
+Palau,Prevalence,2018,34,0,34,2,5,5
+Palau,Prevalence,2023,34,2,34,24,6,6
+Papua New Guinea,DALYs,2010,34,0,34,30,4,4
+Papua New Guinea,DALYs,2016,34,0,34,28,5,5
+Papua New Guinea,DALYs,2018,34,0,34,28,5,5
+Papua New Guinea,DALYs,2023,34,0,34,34,6,6
+Papua New Guinea,Deaths,2010,34,0,34,31,4,4
+Papua New Guinea,Deaths,2016,34,0,34,32,5,5
+Papua New Guinea,Deaths,2018,34,0,34,33,5,5
+Papua New Guinea,Deaths,2023,34,0,34,33,6,6
+Papua New Guinea,Incidence,2010,34,0,34,1,4,5
+Papua New Guinea,Incidence,2016,34,1,34,2,5,5
+Papua New Guinea,Incidence,2018,34,0,34,7,5,5
+Papua New Guinea,Incidence,2023,34,0,34,24,6,6
+Papua New Guinea,Prevalence,2010,34,2,34,3,4,5
+Papua New Guinea,Prevalence,2016,34,2,34,7,5,5
+Papua New Guinea,Prevalence,2018,34,0,34,9,5,5
+Papua New Guinea,Prevalence,2023,34,1,34,30,6,6
+Philippines,DALYs,2010,34,0,34,28,4,4
+Philippines,DALYs,2016,34,0,34,25,5,5
+Philippines,DALYs,2018,34,0,34,19,5,5
+Philippines,DALYs,2023,34,0,34,34,6,6
+Philippines,Deaths,2010,34,0,34,29,4,5
+Philippines,Deaths,2016,34,0,34,27,5,5
+Philippines,Deaths,2018,34,2,34,18,5,5
+Philippines,Deaths,2023,34,0,34,34,6,6
+Philippines,Incidence,2010,34,2,34,9,4,5
+Philippines,Incidence,2016,34,1,34,3,5,5
+Philippines,Incidence,2018,34,0,34,14,5,5
+Philippines,Incidence,2023,34,1,34,27,6,6
+Philippines,Prevalence,2010,34,0,34,12,4,5
+Philippines,Prevalence,2016,34,0,34,4,5,5
+Philippines,Prevalence,2018,34,1,34,13,5,5
+Philippines,Prevalence,2023,34,0,34,23,6,6
+Republic of Korea,DALYs,2010,34,1,34,22,4,4
+Republic of Korea,DALYs,2016,34,2,34,22,5,5
+Republic of Korea,DALYs,2018,34,1,34,19,5,5
+Republic of Korea,DALYs,2023,34,0,34,25,6,6
+Republic of Korea,Deaths,2010,34,1,34,26,4,4
+Republic of Korea,Deaths,2016,34,0,34,27,5,5
+Republic of Korea,Deaths,2018,34,2,34,28,5,5
+Republic of Korea,Deaths,2023,34,1,34,34,6,6
+Republic of Korea,Incidence,2010,34,1,34,6,4,5
+Republic of Korea,Incidence,2016,34,0,34,9,5,5
+Republic of Korea,Incidence,2018,34,0,34,5,5,5
+Republic of Korea,Incidence,2023,34,0,34,14,6,6
+Republic of Korea,Prevalence,2010,34,0,34,6,4,5
+Republic of Korea,Prevalence,2016,34,0,34,3,5,5
+Republic of Korea,Prevalence,2018,34,0,34,4,5,5
+Republic of Korea,Prevalence,2023,34,1,34,11,6,6
+Samoa,DALYs,2010,34,1,34,20,4,5
+Samoa,DALYs,2016,34,1,34,23,5,5
+Samoa,DALYs,2018,34,0,34,28,5,5
+Samoa,DALYs,2023,34,0,34,34,6,6
+Samoa,Deaths,2010,34,1,34,15,4,5
+Samoa,Deaths,2016,34,2,34,28,5,5
+Samoa,Deaths,2018,34,1,34,27,5,5
+Samoa,Deaths,2023,34,0,34,34,6,6
+Samoa,Incidence,2010,34,2,34,18,4,5
+Samoa,Incidence,2016,34,0,34,10,5,5
+Samoa,Incidence,2018,34,0,34,15,5,5
+Samoa,Incidence,2023,34,1,34,24,6,6
+Samoa,Prevalence,2010,34,3,34,11,4,5
+Samoa,Prevalence,2016,34,1,34,8,5,5
+Samoa,Prevalence,2018,34,1,34,10,5,5
+Samoa,Prevalence,2023,34,1,34,21,6,6
+Singapore,DALYs,2010,34,0,34,31,4,4
+Singapore,DALYs,2016,34,0,34,32,5,5
+Singapore,DALYs,2018,34,0,34,33,5,5
+Singapore,DALYs,2023,34,0,34,33,6,6
+Singapore,Deaths,2010,34,0,34,30,4,4
+Singapore,Deaths,2016,34,0,34,32,5,5
+Singapore,Deaths,2018,34,0,34,33,5,5
+Singapore,Deaths,2023,34,1,34,30,6,6
+Singapore,Incidence,2010,34,2,34,5,4,5
+Singapore,Incidence,2016,34,1,34,8,5,5
+Singapore,Incidence,2018,34,1,34,7,5,5
+Singapore,Incidence,2023,34,0,34,20,6,6
+Singapore,Prevalence,2010,34,1,34,5,4,5
+Singapore,Prevalence,2016,34,0,34,13,5,5
+Singapore,Prevalence,2018,34,0,34,7,5,5
+Singapore,Prevalence,2023,34,0,34,21,6,6
+Solomon Islands,DALYs,2010,34,1,34,23,4,4
+Solomon Islands,DALYs,2016,34,0,34,32,5,5
+Solomon Islands,DALYs,2018,34,0,34,29,5,5
+Solomon Islands,DALYs,2023,34,0,34,31,6,6
+Solomon Islands,Deaths,2010,34,1,34,21,4,4
+Solomon Islands,Deaths,2016,34,1,34,28,5,5
+Solomon Islands,Deaths,2018,34,1,34,31,5,5
+Solomon Islands,Deaths,2023,34,0,34,31,6,6
+Solomon Islands,Incidence,2010,34,2,34,9,4,5
+Solomon Islands,Incidence,2016,34,3,34,6,5,5
+Solomon Islands,Incidence,2018,34,1,34,10,5,5
+Solomon Islands,Incidence,2023,34,2,34,22,6,6
+Solomon Islands,Prevalence,2010,34,4,34,10,4,5
+Solomon Islands,Prevalence,2016,34,2,34,9,5,5
+Solomon Islands,Prevalence,2018,34,4,34,8,5,5
+Solomon Islands,Prevalence,2023,34,3,34,26,6,6
+Tokelau,DALYs,2010,34,0,34,24,4,4
+Tokelau,DALYs,2016,34,0,34,32,5,5
+Tokelau,DALYs,2018,34,1,34,31,5,5
+Tokelau,DALYs,2023,34,0,34,34,6,6
+Tokelau,Deaths,2010,34,4,34,26,4,5
+Tokelau,Deaths,2016,34,1,34,30,5,5
+Tokelau,Deaths,2018,34,1,34,30,5,5
+Tokelau,Deaths,2023,34,0,34,34,6,6
+Tokelau,Incidence,2010,34,3,34,0,4,5
+Tokelau,Incidence,2016,34,5,34,13,5,5
+Tokelau,Incidence,2018,34,3,34,19,5,5
+Tokelau,Incidence,2023,34,1,34,29,6,6
+Tokelau,Prevalence,2010,34,1,34,1,4,5
+Tokelau,Prevalence,2016,34,1,34,11,5,5
+Tokelau,Prevalence,2018,34,0,34,12,5,5
+Tokelau,Prevalence,2023,34,1,34,28,6,6
+Tonga,DALYs,2010,34,0,34,33,4,4
+Tonga,DALYs,2016,34,0,34,34,5,5
+Tonga,DALYs,2018,34,0,34,34,5,5
+Tonga,DALYs,2023,34,0,34,34,6,6
+Tonga,Deaths,2010,34,0,34,32,4,4
+Tonga,Deaths,2016,34,0,34,33,5,5
+Tonga,Deaths,2018,34,0,34,31,5,5
+Tonga,Deaths,2023,34,0,34,34,6,6
+Tonga,Incidence,2010,34,1,34,21,4,5
+Tonga,Incidence,2016,34,1,34,14,5,5
+Tonga,Incidence,2018,34,0,34,13,5,5
+Tonga,Incidence,2023,34,0,34,30,6,6
+Tonga,Prevalence,2010,34,0,34,19,4,5
+Tonga,Prevalence,2016,34,0,34,15,5,5
+Tonga,Prevalence,2018,34,2,34,12,5,5
+Tonga,Prevalence,2023,34,1,34,20,6,6
+Tuvalu,DALYs,2010,34,0,34,33,4,4
+Tuvalu,DALYs,2016,34,0,34,33,5,5
+Tuvalu,DALYs,2018,34,0,34,32,5,5
+Tuvalu,DALYs,2023,34,0,34,33,6,6
+Tuvalu,Deaths,2010,34,0,34,33,4,4
+Tuvalu,Deaths,2016,34,2,34,30,5,5
+Tuvalu,Deaths,2018,34,0,34,29,5,5
+Tuvalu,Deaths,2023,34,1,34,31,6,6
+Tuvalu,Incidence,2010,34,1,34,16,4,5
+Tuvalu,Incidence,2016,34,0,34,8,5,5
+Tuvalu,Incidence,2018,34,0,34,9,5,5
+Tuvalu,Incidence,2023,34,0,34,20,6,6
+Tuvalu,Prevalence,2010,34,0,34,13,4,5
+Tuvalu,Prevalence,2016,34,0,34,7,5,5
+Tuvalu,Prevalence,2018,34,0,34,13,5,5
+Tuvalu,Prevalence,2023,34,0,34,21,6,6
+Vanuatu,DALYs,2010,34,0,34,30,4,4
+Vanuatu,DALYs,2016,34,0,34,34,5,5
+Vanuatu,DALYs,2018,34,0,34,33,5,5
+Vanuatu,DALYs,2023,34,0,34,34,6,6
+Vanuatu,Deaths,2010,34,0,34,25,4,4
+Vanuatu,Deaths,2016,34,0,34,34,5,5
+Vanuatu,Deaths,2018,34,0,34,34,5,5
+Vanuatu,Deaths,2023,34,0,34,34,6,6
+Vanuatu,Incidence,2010,34,0,34,11,4,5
+Vanuatu,Incidence,2016,34,0,34,11,5,5
+Vanuatu,Incidence,2018,34,0,34,9,5,5
+Vanuatu,Incidence,2023,34,1,34,26,6,6
+Vanuatu,Prevalence,2010,34,0,34,11,4,5
+Vanuatu,Prevalence,2016,34,0,34,10,5,5
+Vanuatu,Prevalence,2018,34,1,34,12,5,5
+Vanuatu,Prevalence,2023,34,0,34,28,6,6
+Viet Nam,DALYs,2010,34,1,34,28,4,4
+Viet Nam,DALYs,2016,34,0,34,30,5,5
+Viet Nam,DALYs,2018,34,0,34,27,5,5
+Viet Nam,DALYs,2023,34,0,34,31,6,6
+Viet Nam,Deaths,2010,34,2,34,32,4,4
+Viet Nam,Deaths,2016,34,1,34,29,5,5
+Viet Nam,Deaths,2018,34,1,34,31,5,5
+Viet Nam,Deaths,2023,34,0,34,32,6,6
+Viet Nam,Incidence,2010,34,3,34,3,4,5
+Viet Nam,Incidence,2016,34,0,34,5,5,5
+Viet Nam,Incidence,2018,34,2,34,1,5,5
+Viet Nam,Incidence,2023,34,1,34,27,6,6
+Viet Nam,Prevalence,2010,34,0,34,5,4,5
+Viet Nam,Prevalence,2016,34,0,34,5,5,5
+Viet Nam,Prevalence,2018,34,0,34,7,5,5
+Viet Nam,Prevalence,2023,34,1,34,22,6,6
